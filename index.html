@@ -1,54 +1,85 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Advanced Quiz Game</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Quiz-Game</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Momo+Trust+Display&family=Lexend+Deca:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-    <div class="container">
-        <div class="header">
-            <h1 id="level">LEVEL</h1>
-            <div class="score-progress">
-                <p id="score">Score: 0</p>
-                <div class="progress-bar">
-                    <div class="progress"></div>
-                </div>
-            </div>
-        </div>
-        <div class="object">
-            <div class="questions">
-                <p id="questions"></p>
-                <div class="options">
-                    <div class="row">
-                        <div class="option" id="option1" onclick="selectOption(this)"></div>
-                        <div class="option" id="option2" onclick="selectOption(this)"></div>
-                    </div>
-                    <div class="row">
-                        <div class="option" id="option3" onclick="selectOption(this)"></div>
-                        <div class="option" id="option4" onclick="selectOption(this)"></div>
-                    </div>
-                </div>
-            </div>
-            <div class="button">
-                <button id="submit" class="btn" onclick="answerCheck()">SUBMIT</button>
-                <button id="next" class="btn" disabled onclick="nextLevel()">NEXT</button>
-            </div>
-        </div>
-    </div>
-    
-    <div id="endModal" class="modal">
-        <div class="modal-content">
-            <h2>Quiz Completed! 🎉</h2>
-            <p>Your final score is <span id="finalScore">0</span></p>
-            <button class="btn" onclick="restartQuiz()">Play Again</button>
-        </div>
+
+  <section id="categoryScreen" class="category-screen">
+    <h1 class="main-title">Quiz-Game</h1>
+    <p class="subtitle">Choose a category to begin</p>
+
+    <div class="category-grid">
+      <button onclick="startQuiz('html')">🌐 HTML</button>
+      <button onclick="startQuiz('css')">🎨 CSS</button>
+      <button onclick="startQuiz('javascript')">⚡ JavaScript</button>
+      <button onclick="startQuiz('python')">🐍 Python</button>
+      <button onclick="startQuiz('react')">⚛ React</button>
+      <button onclick="startQuiz('node')">🟢 Node.js</button>
     </div>
 
-    <footer>
-        <p id="copyright">&copy; Designed by <a href="https://www.instagram.com/samx4sure/">Samy</a></p>
+    <footer class="credit inside">
+      Made with ❤️ by
+      <a href="https://www.instagram.com/samx4sure/" target="_blank" rel="noopener">Samy</a>
     </footer>
-    <script src="script.js"></script>
+  </section>
+
+  <main id="quizScreen" class="app-wrapper hidden">
+    <div class="quiz-card">
+
+      <header class="quiz-header">
+        <h2 id="categoryTitle"></h2>
+        <button class="home-btn" onclick="goHome()">🏠</button>
+
+        <div class="stats">
+          <span id="level">LEVEL 1</span>
+          <span id="score">Score: 0</span>
+        </div>
+
+        <div class="progress-bar">
+          <div class="progress"></div>
+        </div>
+      </header>
+
+      <section class="quiz-body">
+        <p id="questions" class="question-text"></p>
+
+        <div class="options">
+          <div class="option" id="option1" onclick="selectOption(this)"></div>
+          <div class="option" id="option2" onclick="selectOption(this)"></div>
+          <div class="option" id="option3" onclick="selectOption(this)"></div>
+          <div class="option" id="option4" onclick="selectOption(this)"></div>
+        </div>
+      </section>
+
+      <footer class="quiz-actions">
+        <button class="btn secondary" id="prev" onclick="prevLevel()">Previous</button>
+        <button class="btn primary" id="submit" onclick="submitAnswer()">Submit</button>
+        <button class="btn secondary" id="next" disabled onclick="nextLevel()">Next</button>
+      </footer>
+
+      <footer class="credit inside">
+        Made with ❤️ by
+        <a href="https://www.instagram.com/samx4sure/" target="_blank" rel="noopener">Samy</a>
+      </footer>
+
+    </div>
+  </main>
+
+  <div id="endModal" class="modal">
+    <div class="modal-content">
+      <h2>Quiz Completed</h2>
+      <p>Your Score</p>
+      <h3 id="finalScore">0</h3>
+      <button class="btn primary" onclick="goHome()">Back to Home</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>

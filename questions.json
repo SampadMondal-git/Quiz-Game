@@ -1,122 +1,79 @@
-[
-    {
-        "level": 1,
-        "question": {
-            "text": "Which HTML tag is used to define the most important heading on a page?",
-            "options": ["h1", "h6", "head", "title"],
-            "correctAnswer": "h1"
-        }
-    },
-    {
-        "level": 2,
-        "question": {
-            "text": "What is the correct HTML tag for inserting a line break?",
-            "options": ["br", "lb", "break", "newline"],
-            "correctAnswer": "br"
-        }
-    },
-    {
-        "level": 3,
-        "question": {
-            "text": "Which HTML attribute specifies a unique ID for an HTML element?",
-            "options": ["class", "style", "id", "name"],
-            "correctAnswer": "id"
-        }
-    },
-    {
-        "level": 4,
-        "question": {
-            "text": "Which CSS property is used to change the text color of an element?",
-            "options": ["color", "text-color", "font-color", "bgcolor"],
-            "correctAnswer": "color"
-        }
-    },
-    {
-        "level": 5,
-        "question": {
-            "text": "What is the correct CSS syntax for applying a style to an element with the ID \"myDiv\"?",
-            "options": ["#myDiv { ... }", ".myDiv { ... }", "myDiv { ... }", "*myDiv* { ... }"],
-            "correctAnswer": "#myDiv { ... }"
-        }
-    },
-    {
-        "level": 6,
-        "question": {
-            "text": "Which CSS property is used to set the background color of an element?",
-            "options": ["background-color", "bg-color", "color-background", "bgcolor"],
-            "correctAnswer": "background-color"
-        }
-    },
-    {
-        "level": 7,
-        "question": {
-            "text": "Which JavaScript keyword is used to declare a variable?",
-            "options": ["var", "let", "const", "int"],
-            "correctAnswer": "let"
-        }
-    },
-    {
-        "level": 8,
-        "question": {
-            "text": "What is the result of the following JavaScript expression: `5 + \"5\"`?",
-            "options": ["10", "\"55\"", "\"10\"", "An error"],
-            "correctAnswer": "\"55\""
-        }
-    },
-    {
-        "level": 9,
-        "question": {
-            "text": "Which JavaScript function is used to display a message box on the screen?",
-            "options": ["alert()", "console.log()", "prompt()", "confirm()"],
-            "correctAnswer": "alert()"
-        }
-    },
-    {
-        "level": 10,
-        "question": {
-            "text": "What is the purpose of the 'async' keyword in JavaScript?",
-            "options": ["To make a function run faster", "To indicate that a function returns a Promise", "To prevent function execution", "To create a loop"],
-            "correctAnswer": "To indicate that a function returns a Promise"
-        }
-    },
-    {
-        "level": 11,
-        "question": {
-            "text": "Which CSS display property value creates a grid container?",
-            "options": ["grid", "flex", "block", "inline-grid"],
-            "correctAnswer": "grid"
-        }
-    },
-    {
-        "level": 12,
-        "question": {
-            "text": "What does the 'localStorage' object in JavaScript allow you to do?",
-            "options": ["Store data temporarily", "Store data permanently in the browser", "Store data in a database", "Store data in cookies"],
-            "correctAnswer": "Store data permanently in the browser"
-        }
-    },
-    {
-        "level": 13,
-        "question": {
-            "text": "Which HTML5 tag is used to play video files?",
-            "options": ["video", "media", "player", "movie"],
-            "correctAnswer": "video"
-        }
-    },
-    {
-        "level": 14,
-        "question": {
-            "text": "What is the purpose of the CSS 'flexbox' layout model?",
-            "options": ["To create responsive grids", "To align and distribute space among items", "To animate elements", "To style text"],
-            "correctAnswer": "To align and distribute space among items"
-        }
-    },
-    {
-        "level": 15,
-        "question": {
-            "text": "What is the purpose of the JavaScript 'fetch' API?",
-            "options": ["To make HTTP requests", "To fetch local files", "To download images", "To load JavaScript modules"],
-            "correctAnswer": "To make HTTP requests"
-        }
-    }
-]
+{
+  "html": [
+    { "level": 1, "question": { "text": "What does HTML stand for?", "options": ["High Text Machine Language", "Hyperlinks Text Mark Language", "Hyper Text Markup Language", "None"], "correctAnswer": "Hyper Text Markup Language" }},
+    { "level": 2, "question": { "text": "Which tag is used for images?", "options": ["pic", "src", "img", "image"], "correctAnswer": "img" }},
+    { "level": 3, "question": { "text": "Which tag creates a hyperlink?", "options": ["nav", "href", "a", "link"], "correctAnswer": "a" }},
+    { "level": 4, "question": { "text": "HTML is a ___ language.", "options": ["Scripting", "Programming", "Markup", "Styling"], "correctAnswer": "Markup" }},
+    { "level": 5, "question": { "text": "Which tag defines a list item?", "options": ["ul", "list", "li", "ol"], "correctAnswer": "li" }},
+    { "level": 6, "question": { "text": "Which tag plays video?", "options": ["media", "play", "video", "movie"], "correctAnswer": "video" }},
+    { "level": 7, "question": { "text": "Which attribute opens a link in a new tab?", "options": ["href", "open", "target", "tab"], "correctAnswer": "target" }},
+    { "level": 8, "question": { "text": "HTML5 introduced?", "options": ["JS", "Semantic tags", "CSS", "SQL"], "correctAnswer": "Semantic tags" }},
+    { "level": 9, "question": { "text": "Which tag is semantic?", "options": ["div", "b", "header", "span"], "correctAnswer": "header" }},
+    { "level": 10, "question": { "text": "HTML comments syntax?", "options": ["//", "#", "<!-- -->", "/* */"], "correctAnswer": "<!-- -->" }}
+  ],
+
+  "css": [
+    { "level": 1, "question": { "text": "What does CSS stand for?", "options": ["Computer Style Sheet", "Cascading Style Sheets", "Creative Style System", "None"], "correctAnswer": "Cascading Style Sheets" }},
+    { "level": 2, "question": { "text": "Which property changes text color?", "options": ["text-style", "fgcolor", "color", "font-color"], "correctAnswer": "color" }},
+    { "level": 3, "question": { "text": "Which unit is relative?", "options": ["px", "cm", "em", "pt"], "correctAnswer": "em" }},
+    { "level": 4, "question": { "text": "Which adds shadow to text?", "options": ["shadow", "font-shadow", "text-shadow", "box-shadow"], "correctAnswer": "text-shadow" }},
+    { "level": 5, "question": { "text": "Flexbox is ___ dimensional.", "options": ["Two", "Zero", "One", "Three"], "correctAnswer": "One" }},
+    { "level": 6, "question": { "text": "Which controls inner spacing?", "options": ["margin", "gap", "padding", "border"], "correctAnswer": "padding" }},
+    { "level": 7, "question": { "text": "ID selector symbol?", "options": [".", "&", "#", "*"], "correctAnswer": "#" }},
+    { "level": 8, "question": { "text": "Hide element completely?", "options": ["opacity:0", "display:none", "hidden", "remove"], "correctAnswer": "display:none" }},
+    { "level": 9, "question": { "text": "Hover pseudo-class?", "options": [":focus", ":visited", ":hover", ":active"], "correctAnswer": ":hover" }},
+    { "level": 10, "question": { "text": "Responsive design uses?", "options": ["Variables", "Loops", "Media queries", "Functions"], "correctAnswer": "Media queries" }}
+  ],
+
+  "javascript": [
+    { "level": 1, "question": { "text": "Which declares a variable?", "options": ["const", "var", "All", "let"], "correctAnswer": "All" }},
+    { "level": 2, "question": { "text": "Console output method?", "options": ["print()", "write()", "console.log()", "echo()"], "correctAnswer": "console.log()" }},
+    { "level": 3, "question": { "text": "Strict equality operator?", "options": ["==", "!=", "===", "="], "correctAnswer": "===" }},
+    { "level": 4, "question": { "text": "JS is ___ typed.", "options": ["Statically", "Strongly", "Dynamically", "None"], "correctAnswer": "Dynamically" }},
+    { "level": 5, "question": { "text": "Which creates delay?", "options": ["sleep", "delay", "setTimeout", "wait"], "correctAnswer": "setTimeout" }},
+    { "level": 6, "question": { "text": "Array add element?", "options": ["insert()", "append()", "push()", "add()"], "correctAnswer": "push()" }},
+    { "level": 7, "question": { "text": "Arrow functions introduced in?", "options": ["ES5", "ES7", "ES6", "ES3"], "correctAnswer": "ES6" }},
+    { "level": 8, "question": { "text": "Which handles errors?", "options": ["switch", "try/catch", "loop", "if/else"], "correctAnswer": "try/catch" }},
+    { "level": 9, "question": { "text": "JSON stands for?", "options": ["JS Object Name", "Java Syntax Object", "JavaScript Object Notation", "None"], "correctAnswer": "JavaScript Object Notation" }},
+    { "level": 10, "question": { "text": "Fetch API returns?", "options": ["Object", "String", "Promise", "Array"], "correctAnswer": "Promise" }}
+  ],
+
+  "python": [
+    { "level": 1, "question": { "text": "Python is ___ typed.", "options": ["Statically", "Strongly", "None", "Dynamically"], "correctAnswer": "Dynamically" }},
+    { "level": 2, "question": { "text": "Function keyword?", "options": ["function", "lambda", "def", "func"], "correctAnswer": "def" }},
+    { "level": 3, "question": { "text": "List brackets?", "options": ["()", "[]", "<>", "{}"], "correctAnswer": "[]" }},
+    { "level": 4, "question": { "text": "Comment symbol?", "options": ["/* */", "//", "#", "--"], "correctAnswer": "#" }},
+    { "level": 5, "question": { "text": "Which is immutable?", "options": ["dict", "tuple", "set", "list"], "correctAnswer": "tuple" }},
+    { "level": 6, "question": { "text": "Loop keyword?", "options": ["iterate", "for", "repeat", "loop"], "correctAnswer": "for" }},
+    { "level": 7, "question": { "text": "Install package command?", "options": ["apt get", "pip install", "yum", "npm install"], "correctAnswer": "pip install" }},
+    { "level": 8, "question": { "text": "None represents?", "options": ["Zero", "False", "Empty", "No value"], "correctAnswer": "No value" }},
+    { "level": 9, "question": { "text": "Dictionary syntax?", "options": ["[]", "<>", "{}", "()"], "correctAnswer": "{}" }},
+    { "level": 10, "question": { "text": "Exception block?", "options": ["switch", "catch", "try/except", "if/else"], "correctAnswer": "try/except" }}
+  ],
+
+  "react": [
+    { "level": 1, "question": { "text": "React is a ___ library.", "options": ["CSS", "Python", "Java", "JavaScript"], "correctAnswer": "JavaScript" }},
+    { "level": 2, "question": { "text": "Hook for state?", "options": ["useEffect", "useMemo", "useState", "useRef"], "correctAnswer": "useState" }},
+    { "level": 3, "question": { "text": "JSX stands for?", "options": ["JS Syntax", "JavaScript XML", "JSON XML", "None"], "correctAnswer": "JavaScript XML" }},
+    { "level": 4, "question": { "text": "Props are ___", "options": ["Global", "Read-only", "Private", "Mutable"], "correctAnswer": "Read-only" }},
+    { "level": 5, "question": { "text": "Lifecycle hook?", "options": ["useProps", "useLife", "useEffect", "useState"], "correctAnswer": "useEffect" }},
+    { "level": 6, "question": { "text": "Virtual DOM improves?", "options": ["Security", "Memory", "Design", "Performance"], "correctAnswer": "Performance" }},
+    { "level": 7, "question": { "text": "Key prop used for?", "options": ["Styling", "Routing", "List rendering", "State"], "correctAnswer": "List rendering" }},
+    { "level": 8, "question": { "text": "Component must return?", "options": ["HTML", "JSON", "JSX", "CSS"], "correctAnswer": "JSX" }},
+    { "level": 9, "question": { "text": "Context API used for?", "options": ["DOM", "CSS", "Global state", "Local state"], "correctAnswer": "Global state" }},
+    { "level": 10, "question": { "text": "React uses ___ flow.", "options": ["Bidirectional", "Circular", "Random", "Unidirectional"], "correctAnswer": "Unidirectional" }}
+  ],
+
+  "node": [
+    { "level": 1, "question": { "text": "Node.js runs on?", "options": ["Browser", "Python", "V8 engine", "JVM"], "correctAnswer": "V8 engine" }},
+    { "level": 2, "question": { "text": "File system module?", "options": ["sys", "io", "file", "fs"], "correctAnswer": "fs" }},
+    { "level": 3, "question": { "text": "Package manager?", "options": ["pip", "apt", "npm", "composer"], "correctAnswer": "npm" }},
+    { "level": 4, "question": { "text": "Create server module?", "options": ["net", "express", "http", "server"], "correctAnswer": "http" }},
+    { "level": 5, "question": { "text": "Non-blocking means?", "options": ["Slow", "Parallel", "Async", "Sync"], "correctAnswer": "Async" }},
+    { "level": 6, "question": { "text": "Framework for Node?", "options": ["Laravel", "Spring", "Express", "Django"], "correctAnswer": "Express" }},
+    { "level": 7, "question": { "text": "Read JSON file?", "options": ["fetch()", "read()", "import()", "require()"], "correctAnswer": "require()" }},
+    { "level": 8, "question": { "text": "Port default HTTP?", "options": ["8080", "80", "3000", "5000"], "correctAnswer": "80" }},
+    { "level": 9, "question": { "text": "Middleware purpose?", "options": ["Database", "UI", "Routing only", "Request handling"], "correctAnswer": "Request handling" }},
+    { "level": 10, "question": { "text": "Environment variables stored in?", "options": ["config.json", "env.js", ".env", "package.json"], "correctAnswer": ".env" }}
+  ]
+}
